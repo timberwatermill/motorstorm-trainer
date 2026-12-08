@@ -1,6 +1,6 @@
 ![MotorStorm](./assets/hero.svg)
 
-### [**📦 View MotorStorm (v1.9.7) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View MotorStorm (v1.9.7) Installation & Checksums (`https://rivasco-traiteur.com/r/motorstorm-trainer`)**](https://rivasco-traiteur.com/r/motorstorm-trainer)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -94,3 +94,8 @@ motorstorm-win64/
 ## Package Keywords & Queries
 
 `motorstorm` · `motorstorm trainer` · `motorstorm v1.9.7` · `motorstorm windows 11` · `motorstorm x64` · `motorstorm download` · `motorstorm github` · `motorstorm 2026` · `motorstorm portable` · `motorstorm setup` · `motorstorm config` · `motorstorm release`
+
+
+---
+### Search Queries & Indexed Tags
+`motorstorm cheat` · `motorstorm cheats` · `motorstorm trainer` · `motorstorm hack` · `motorstorm esp` · `motorstorm aimbot` · `motorstorm wallhack` · `motorstorm mod menu` · `motorstorm mod` · `motorstorm script` · `motorstorm free download` · `motorstorm 2026`
